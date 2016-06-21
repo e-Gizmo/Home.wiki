@@ -14,6 +14,7 @@
 &nbsp;&nbsp;Smart: _+63.921.779.0748_  
 &nbsp;&nbsp;Globe: _+63.927.310.0534_  
 &nbsp;&nbsp;Sun: _+63.923.247.6502_  
-**Mobile Technical Support:(_Call Only_)**  
+**Mobile Technical Support:**  
+**(_Call Only_)**  
 &nbsp;&nbsp;Smart: _+63.908.357.7562_  
 &nbsp;&nbsp;Globe: _+63.995.323.1135_  
