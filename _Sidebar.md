@@ -1,1 +1,1 @@
-![e-Gizmo](http://www.e-gizmo.com/oc/image/catalog/egizmo-horizontal.png)
+[e-Gizmo](http://i.imgur.com/bnVU9OW.png)
