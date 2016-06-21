@@ -1,0 +1,3 @@
+#e-Gizmo Wiki
+
+##*UNDER CONSTRUCTION*
