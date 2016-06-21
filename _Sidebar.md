@@ -9,8 +9,9 @@
 
 ***
 ##Contact Info
-**E-Mail:**&nbsp;&nbsp; _egizmo.sales@gmail.com_  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _egizmo.technical@gmail.com_  
+**E-Mail:**  
+_egizmo.sales@gmail.com_  
+_egizmo.technical@gmail.com_  
 
 **Phone:** _(02) 536-33-78_  
 
