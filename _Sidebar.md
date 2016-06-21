@@ -1,1 +1,1 @@
-![](https://i.imgur.com/MVQHyCK.png =500x500 "e-Gizmo")
+![](https://i.imgur.com/MVQHyCK.png =500x500)
