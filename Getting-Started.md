@@ -1,10 +1,10 @@
 #### _A total newbie's guide to gizDuino!_
 =========
 #### Contents:
- 1. [[Arduino IDE and Drivers|Getting-Started#Arduino-IDE-and-Drivers]]
-   - [[Installation Guide|Getting-Started#Installation-Guide]]  
-     a. [[Driver Installation|Getting-Started#Driver-Installation]]
-        - [[On 64-bit Windows 8/ 8.1/ 10|Getting-Started#On-64-bit-Windows-8-81-10]]  
+ 1. [[Arduino IDE and Drivers|Getting-Started#arduino-ide-and-drivers]]
+   - [[Installation Guide|Getting-Started#installation-guide]]  
+     a. [[Driver Installation|Getting-Started#driver-installation]]
+        - [[On 64-bit Windows 8/ 8.1/ 10|Getting-Started#on-64-bit-windows-8-81-10]]  
         - _On 64-bit Windows 7_  
 
      b. _Which Arduino IDE to use?_  
@@ -59,3 +59,5 @@ If your Operating System (64-bit Windows 8, 8.1 and 10) has **Driver signature e
   ![](http://i.imgur.com/zEKknRE.png?1)
 
  7. Your PC will restart after step six, wait till startup and install as normal.
+
+
