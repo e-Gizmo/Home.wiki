@@ -72,4 +72,5 @@ If your Operating System (64-bit Windows 8, 8.1 and 10) has **Driver signature e
 ##ii. Which Arduino IDE to use?
 ![](http://i.imgur.com/ZdOqvdI.png)
 
-   This gets asked more than it it should so this question gets to have its own section. Which to one to use? As it usually is with everything else, it really depends on what you need.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This gets asked more than it it should so this question gets to have its own section. Which to one to use? As it usually is with everything else, it really depends on what you need. The huge gap between versions (_1.0.6 to 1.6.9_) mainly means a ton of changes and improvements in terms of GUI and **changes in the way that the IDE handles libraries**. We don't have the specifics here but here's a link to the Arduino main site's release logs \[[here](https://www.arduino.cc/en/Main/ReleaseNotes)\].  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**A good rule of thumb is to check which version the library you will be using and stick to that.**  
