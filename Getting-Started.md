@@ -1,5 +1,4 @@
-#### _A total newbie's guide to gizDuino!_
-=========
+## _A total newbie's guide to gizDuino!_
 #### Contents:
 0. [[Arduino IDE and Drivers|Getting-Started#arduino-ide-and-drivers]]
   0. [[Installation Guide|Getting-Started#i-installation-guide]]
@@ -71,4 +70,6 @@ If your Operating System (64-bit Windows 8, 8.1 and 10) has **Driver signature e
  0. Wait till startup and install your drivers as normal.
 
 ##ii. Which Arduino IDE to use?
+![](http://i.imgur.com/ZdOqvdI.png)
 
+   This gets asked more than it it should so this question gets to have its own section. Which to one to use? As it usually is with everything else, it really depends on what you need.  
