@@ -6,7 +6,7 @@
     - [[How to Disable Driver Signature Enforcement|Getting-Started#how-to-disable-driver-signature-enforcement]]
         - [[On 64-bit Windows 8/ 8.1/ 10|Getting-Started#on-64-bit-windows-8-81-10]]
         - [[On 64-bit Windows 7|Getting-Started#on-64-bit-windows-7]]
-  0. _Which Arduino IDE to use?_
+  0. [[Which Arduino IDE to use?|Getting-Started#ii-which-arduino-ide-to-use]]
 
 0. _Uploading Sketches to your gizDuino_
 
@@ -72,5 +72,12 @@ If your Operating System (64-bit Windows 8, 8.1 and 10) has **Driver signature e
 ##ii. Which Arduino IDE to use?
 ![](http://i.imgur.com/ZdOqvdI.png)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This gets asked more than it it should so this question gets to have its own section. Which to one to use? As it usually is with everything else, it really depends on what you need. The huge gap between versions (_1.0.6 to 1.6.9_) mainly means a ton of changes and improvements in terms of GUI and **changes in the way that the IDE handles libraries**. We don't have the specifics here but here's a link to the Arduino main site's release logs \[[here](https://www.arduino.cc/en/Main/ReleaseNotes)\].  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**A good rule of thumb is to check which version the library you will be using and stick to that.**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This gets asked more than it it should so this question gets to have its own section. Which to one to use? As it usually is with everything else, it really depends on what you need. **A good rule of thumb is to check which version the library you will be using is compatible with and stick to that.** The huge gap between versions (_1.0.6 to 1.6.9_) means a ton of changes and improvements in terms of GUI and **changes in the way that the IDE handles libraries**. We don't have the specifics here but here's a link to the Arduino main site's release logs \[[here](https://www.arduino.cc/en/Main/ReleaseNotes)\].  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+
+##Uploading Sketches to your Gizuino
+_Make sure all of the drivers are installed and your Arduino 1.X.X is patched_  
+
+0. Start your downloaded **PATCHED** Arduino IDE.
+0. Open your chosen sketch.
+0. Click on the (:ballot_box_with_check:) **Upload Button** or press "**Ctrl+U**" on your keyboard.
