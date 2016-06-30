@@ -81,3 +81,6 @@ _Make sure all of the drivers are installed and your Arduino 1.X.X is patched_
 0. Start your downloaded **PATCHED** Arduino IDE.
 0. Open your chosen sketch.
 0. Click on the (:ballot_box_with_check:) **Upload Button** or press "**Ctrl+U**" on your keyboard.
+0. Wait for Uploading bar to finish.
+0. Done!
+
