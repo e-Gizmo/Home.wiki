@@ -1,14 +1,15 @@
 ## _A total newbie's guide to gizDuino!_
 #### Contents:
-0. [[Arduino IDE and Drivers|Getting-Started#arduino-ide-and-drivers]]
-  0. [[Installation Guide|Getting-Started#i-installation-guide]]
+0. **[[Arduino IDE and Drivers|Getting-Started#arduino-ide-and-drivers]]**
+  0. [[Installation Guide|Getting-Started#installation-guide]]
     - [[Driver Installation|Getting-Started#driver-installation]]
     - [[How to Disable Driver Signature Enforcement|Getting-Started#how-to-disable-driver-signature-enforcement]]
         - [[On 64-bit Windows 8/ 8.1/ 10|Getting-Started#on-64-bit-windows-8-81-10]]
         - [[On 64-bit Windows 7|Getting-Started#on-64-bit-windows-7]]
-  0. [[Which Arduino IDE to use?|Getting-Started#ii-which-arduino-ide-to-use]]
+  0. [[Which Arduino IDE to use?|Getting-Started#which-arduino-ide-to-use]]
 
-0. _Uploading Sketches to your gizDuino_
+0. **[[Uploading Sketches to your gizDuino|Getting-Started#uploading-sketches-to-your-gizduino]]**
+   0. [[On Gizduino 328, +644, +324, +164|Getting-Started#on-gizduino-328-644-324-164]]
 
 0. _Testing your gizDuino at home_
 
@@ -25,7 +26,7 @@
    - [Patch file for 1.0.6 and below](https://github.com/e-Gizmo/gizDuino-Patch-1.0.6/archive/master.zip)
    - [Patch file for 1.6.9](https://github.com/e-Gizmo/gizDuino-Patch-1.6.9/archive/master.zip)
 
-##i. Installation Guide
+##Installation Guide
 ####Driver Installation
  0. Download the driver software using the [[links|Getting-Started#Arduino-IDE-and-Drivers]] above.
  0. Unzip or unrar the files and install.
@@ -69,7 +70,7 @@ If your Operating System (64-bit Windows 8, 8.1 and 10) has **Driver signature e
  
  0. Wait till startup and install your drivers as normal.
 
-##ii. Which Arduino IDE to use?
+##Which Arduino IDE to use?
 ![](http://i.imgur.com/ZdOqvdI.png)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This gets asked more than it it should so this question gets to have its own section. Which to one to use? As it usually is with everything else, it really depends on what you need. **A good rule of thumb is to check which version the library you will be using is compatible with and stick to that.** The huge gap between versions (_1.0.6 to 1.6.9_) means a ton of changes and improvements in terms of GUI and **changes in the way that the IDE handles libraries**. We don't have the specifics here but here's a link to the Arduino main site's release logs \[[here](https://www.arduino.cc/en/Main/ReleaseNotes)\].  
@@ -77,10 +78,10 @@ If your Operating System (64-bit Windows 8, 8.1 and 10) has **Driver signature e
 
 ##Uploading Sketches to your Gizuino
 _Make sure all of the drivers are installed and your Arduino 1.X.X is patched_  
-
+####On GizDuino 168, 328, X, +644, +324, +164:
 0. Start your downloaded **PATCHED** Arduino IDE.
 0. Open your chosen sketch.
-0. Click on the (:ballot_box_with_check:) **Upload Button** or press "**Ctrl+U**" on your keyboard.
+0. Click on the **Upload Button** or press "**Ctrl+U**" on your keyboard.
 0. Wait for Uploading bar to finish.
 0. Done!
 
