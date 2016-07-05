@@ -6,6 +6,7 @@
     - [[How to Disable Driver Signature Enforcement|Getting-Started#how-to-disable-driver-signature-enforcement]]
         - [[On 64-bit Windows 8/ 8.1/ 10|Getting-Started#on-64-bit-windows-8-81-10]]
         - [[On 64-bit Windows 7|Getting-Started#on-64-bit-windows-7]]
+  0. [[Manual Patching Guide|Getting-Started#manual-patching-guide]]
   0. [[Which Arduino IDE to use?|Getting-Started#which-arduino-ide-to-use]]
 
 0. **[[Uploading Sketches to your gizDuino|Getting-Started#uploading-sketches-to-your-gizduino]]**
@@ -69,6 +70,24 @@ If your Operating System (64-bit Windows 8, 8.1 and 10) has **Driver signature e
    ![](http://i.imgur.com/Bitj9G1.png?1)
  
  0. Wait till startup and install your drivers as normal.
+
+##Manual Patching Guide
+_Close all open Arduino applications when patching!_
+ 0. Unzip Compressed folder
+
+    ![](http://i.imgur.com/3XeIbOo.png)
+
+ 0. Copy 'gizduino-' folder
+
+    ![](http://i.imgur.com/nUuE9nR.png)
+
+ 0. Paste to Arduino folder>harware folder>(gizduino- folder)
+
+    ![](http://i.imgur.com/zh6dquW.png)
+
+ 0. You can now open and use the Arduino IDE- Software with e-Gizmo microcontrollers! :smiley:
+
+    ![](http://i.imgur.com/Vnar1M1.png)
 
 ##Which Arduino IDE to use?
 ![](http://i.imgur.com/ZdOqvdI.png)
