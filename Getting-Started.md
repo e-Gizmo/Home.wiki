@@ -92,8 +92,8 @@ _Close all open Arduino applications when patching!_
 ##Which Arduino IDE to use?
 ![](http://i.imgur.com/ZdOqvdI.png)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This gets asked more than it it should so this question gets to have its own section. Which to one to use? As it usually is with everything else, it really depends on what you need. **A good rule of thumb is to check which version the library you will be using is compatible with and stick to that.** The huge gap between versions (_1.0.6 to 1.6.9_) means a ton of changes and improvements in terms of GUI and **changes in the way that the IDE handles libraries**. We don't have the specifics here but here's a link to the Arduino main site's release logs \[[here](https://www.arduino.cc/en/Main/ReleaseNotes)\].  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This gets asked more than it it should so this question gets to have its own section. Which to one to use? As it usually is with everything else, it really depends on what you need. A good rule of thumb is to **check which version the library you will be using is compatible with and stick to that.** Also, the **Gizduino miniUSB isn't compatible with the 1.6.x versions as of _yet_.** The huge gap between versions (_1.0.6 to 1.6.9_) means a ton of changes and improvements in terms of GUI, **changes in the way that the IDE handles libraries and derivative boards**. We don't have the specifics here but here's a link to the Arduino main site's release logs \[[here](https://www.arduino.cc/en/Main/ReleaseNotes)\].  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ##Uploading Sketches to your Gizuino
 _Make sure all of the drivers are installed and your Arduino 1.X.X is patched_  
