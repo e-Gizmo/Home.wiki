@@ -119,9 +119,7 @@ _Close all open Arduino applications when patching!_
     
     **For the Gizduino MiniUSB:**
       - A jumper should be placed on the J2 jumper pins on the Gizduino MiniUSB board.
-              
       - Press and hold the **Reset** button and plug in the Gizduino MiniUSB to your USB port.
-            
       - Release the **Reset** button.
               
  0. Launch your chosen Arduino programming software.
@@ -129,20 +127,15 @@ _Close all open Arduino applications when patching!_
  0. Go to the **File** tab and click on **Open** to load your sketch (.ino file) to the IDE.
 
  0. Go to the **Tools** tab and hover over the **Board** option and select the board you're using from the list.  
-   _If you can't find any Gizduino Boards from the selection list, your Arduino IDE isn't patched.  
+   _If you can't find any Gizduino Boards from the selection list, your Arduino IDE isn't patched._  
   
  0. Again, go to the **Tools** tab and hover over the **Port** option.  
-
-    
-  Check if the serial port selection is correct.
+    Check if the serial port selection is correct.
     - On Windows using the **Device Manager**.
     - On OSX it should be named something like /dev/tty.usbserial****.
     - On Linux this command "ls /dev/serial/" should list all available USB ports.
   
  0. Next press the **Upload** button or **Ctrl+U** on your keyboard.
    
-   
- 0. Wait for a bit for your sketch to compile and upload. A few LEDs should be blinking.
-   
-    
-  After a few seconds your code should be running! Happy Coding!
+ 0. Wait for a bit for your sketch to compile and upload. A few LEDs should be blinking. 
+    After a few seconds your code should be running! Happy Coding!
