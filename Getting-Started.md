@@ -8,7 +8,7 @@
         - [[On 64-bit Windows 7|Getting-Started#on-64-bit-windows-7]]
   0. [[Manual Patching Guide|Getting-Started#manual-patching-guide]]
   0. [[Which Arduino IDE to use?|Getting-Started#which-arduino-ide-to-use]]
-0. **[[Uploading Sketches to your gizDuino|Getting-Started#uploading-sketches-to-your-gizuino]]**
+0. **[[Uploading Sketches to your gizDuino|Getting-Started#uploading-your-sketches]]**
 0. _Testing your gizDuino at home_
 
 =========
