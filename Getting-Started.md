@@ -1,3 +1,9 @@
+#_What is Gizduino?_
+![Gizduino](http://1.bp.blogspot.com/-39aaoMs3OSI/VjMOQZ8PjAI/AAAAAAAAABA/zS1uwnNfJH8/s1600/gizduino%2Bhistory.png)
+
+GizDuino is a microcontroller board based on the ATmega328P and ATmega168P IC with a 16 MHz Crystal oscillator. It uses a USB Connector (mini Type B) to connect it to a computer and start programming! It also has a DC Jack for external power supply for those projects that needs that extra oomph. It is an open source computing platform based on simple input/output board and the use of standard programming language. Gizduino uses the same Arduino IDE for the Arduino/Genuino Boards.
+
+
 ## _A total newbie's guide to gizDuino!_
 #### Contents:
 0. **[[Arduino IDE and Drivers|Getting-Started#arduino-ide-and-drivers]]**
