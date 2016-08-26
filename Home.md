@@ -2,8 +2,8 @@
 ====
 ###Welcome to the wiki!
 
-To help you understand the manuals a bit better here's a few helpful reads:  
- - Schematic Cheatsheet:  
+To help you get started, here are a few things to keep in mind:  
+ - Here, have a Schematic Cheatsheet:  
 
    >Schem_cheat.jpg // coming soon :warning:  ; 
 
